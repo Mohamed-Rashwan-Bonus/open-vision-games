@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+.DS_Store?
+._*
+
+# MediaPipe models (downloaded automatically on first run)
+*.task
+
+# Build artifacts
+*.exe
+*.spec
+
+# Logs
+*.log
+
+# Dataset files
+*.csv
