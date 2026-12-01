@@ -62,6 +62,11 @@ for a smoke test without sitting through a whole game.
 
 ## Quick Start
 
+From the repo root, run `setup.bat` (Windows) or `./setup.sh` — it creates the
+shared `.venv` and installs everything. Then double-click `run.bat`.
+
+Doing it by hand instead:
+
 ```bash
 # 1. Create a virtual environment (one time)
 python -m venv .venv
@@ -77,7 +82,7 @@ pip install -r requirements.txt
 python fruit_ninja.py
 ```
 
-Or just double-click **`run.bat`** on Windows.
+Or just double-click **`run.bat`** on Windows (`./run.sh` on macOS/Linux).
 
 ## Booth Setup
 

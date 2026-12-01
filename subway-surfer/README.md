@@ -23,7 +23,11 @@ Control Subway Surfers (browser version) with your **full body** using webcam po
 
 ## Quick Start
 
+From the repo root, run `setup.bat` (Windows) or `./setup.sh` — it creates the
+shared `.venv` and installs everything. Then double-click `run.bat`.
+
 ```bash
+# Manual path, if you prefer a per-game environment
 # 1. Create virtual environment (one time)
 python -m venv .venv
 
@@ -39,7 +43,7 @@ pip install -r requirements.txt
 python subway_surfer.py
 ```
 
-Or double-click **`run.bat`** on Windows.
+Or double-click **`run.bat`** on Windows (`./run.sh` on macOS/Linux).
 
 ## Booth Setup
 

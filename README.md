@@ -28,6 +28,30 @@ Point your **index finger** and swipe to slice fruits. Open your **palm** to sta
 
 ---
 
+## ⚡ Quick setup (one click)
+
+In the repo root:
+
+| OS | Do this |
+|---|---|
+| **Windows** | double-click **`setup.bat`** |
+| macOS / Linux | `chmod +x setup.sh && ./setup.sh` |
+
+That one script will:
+
+1. find Python (3.9+, 3.12 recommended) and check the version,
+2. create a single shared virtual environment at `.venv/`,
+3. install everything from the root **`requirements.txt`**,
+4. run **`verify_env.py`** — versions, the MediaPipe Tasks API, both models and the webcam.
+
+Then start a game with `fruit-ninja\run.bat` or `subway-surfer\run.bat`
+(`./fruit-ninja/run.sh`, `./subway-surfer/run.sh` on macOS/Linux). Those
+launchers pick the shared `.venv` automatically and fall back to system Python.
+
+Everything is plain `pip` — no build tools, no compiler needed.
+
+---
+
 ## 🚀 Complete Setup Guide (New Laptop)
 
 Follow these steps **in order**. This assumes a fresh Windows laptop.
@@ -56,6 +80,10 @@ cd open-vision-games
 
 ### Step 3 — Set Up Fruit Ninja (Laptop 1)
 
+> The root `setup.bat` / `setup.sh` already installs both games into one shared
+> `.venv`. Follow the manual steps below only if you want a **separate**
+> environment just for this game.
+
 ```powershell
 cd fruit-ninja
 
@@ -75,6 +103,8 @@ python fruit_ninja.py
 The hand tracking model (`hand_landmarker.task`) downloads automatically on first run (~12 MB).
 
 ### Step 4 — Set Up Subway Surfer (Laptop 2)
+
+> Same as above — the root `setup.bat` / `setup.sh` covers this game too.
 
 ```powershell
 cd subway-surfer
@@ -182,10 +212,15 @@ open-vision-games/
 ├── README.md                       ← this file
 ├── .gitignore
 │
+├── requirements.txt                ← all deps for both games
+├── setup.bat                       ← Windows one-click setup
+├── setup.sh                        ← macOS / Linux setup
+├── verify_env.py                   ← versions + models + camera check
+│
 ├── fruit-ninja/
 │   ├── fruit_ninja.py              ← main game (Laptop 1)
-│   ├── run.bat                     ← double-click launcher
-│   ├── requirements.txt
+│   ├── run.bat / run.sh            ← launchers
+│   ├── requirements.txt            ← fruit-ninja only
 │   ├── README.md
 │   ├── hand_landmarker.task        ← AI model (auto-downloaded)
 │   └── Fruit-Ninja-master/         ← image & sound assets
@@ -195,8 +230,8 @@ open-vision-games/
 │
 └── subway-surfer/
     ├── subway_surfer.py            ← main controller (Laptop 2)
-    ├── run.bat                     ← double-click launcher
-    ├── requirements.txt
+    ├── run.bat / run.sh            ← launchers
+    ├── requirements.txt            ← subway-surfer only
     ├── README.md
     └── pose_landmarker.task        ← AI model (auto-downloaded)
 ```

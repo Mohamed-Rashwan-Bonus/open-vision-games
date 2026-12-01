@@ -1,0 +1,25 @@
+# open-vision-games — shared dependencies
+#
+# One file for the whole repo. The per-game requirements.txt files are kept
+# for anyone running a single game in isolation; this is the superset.
+#
+#   python -m pip install -r requirements.txt
+#
+# Verified against Python 3.12 on Windows:
+#   opencv-python 5.1.0 / mediapipe 1.2.3 / numpy 2.5.5 / pygame 2.6.1
+#   pyautogui 0.9.54 / Pillow 13.0.0
+
+# ── Vision (both games) ─────────────────────────────────────────────────────
+# mediapipe >=0.10.14 is the first release with the Tasks API
+# (HandLandmarker / PoseLandmarker) that fruit_ninja.py and subway_surfer.py
+# are written against.  mediapipe 1.x also works.
+opencv-python>=4.8.0
+mediapipe>=0.10.18
+numpy>=1.24.0
+
+# ── fruit-ninja only ────────────────────────────────────────────────────────
+pygame>=2.5.0
+
+# ── subway-surfer only ──────────────────────────────────────────────────────
+pyautogui>=0.9.54
+Pillow>=10.0.0
