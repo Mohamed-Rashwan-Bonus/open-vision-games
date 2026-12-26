@@ -1,6 +1,6 @@
 # Open Vision Games
 
-Two games you control with your body using only a webcam — no keyboard, no controller. Built with OpenCV and MediaPipe for live demos.
+Two camera-controlled games built with Python, OpenCV, and MediaPipe for live demos - no keyboard, no controller, just your webcam.
 
 | Game | How you play | Built with |
 | --- | --- | --- |
