@@ -7,6 +7,7 @@ Called at the end of setup.bat / setup.sh, and safe to run any time:
 
 Prints installed versions, confirms the MediaPipe Tasks API is present, and
 probes the webcam. Exits non-zero if a hard requirement is missing.
+Works on Windows, macOS, and Linux.
 """
 
 import os
