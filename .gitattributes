@@ -1,0 +1,3 @@
+# The original Fruit Ninja JS game is kept only as an asset pack (images + sounds).
+# It is not part of this project's source code, so exclude it from language stats.
+fruit-ninja/Fruit-Ninja-master/** linguist-vendored
